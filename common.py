@@ -9,7 +9,8 @@ One CSV per participant and conversation, named
     {ENG|JPN}{dyad number}_P{participant}_{ftf|btb}_{topic1|topic2}_headnod.csv
 for example ENG3_P1_ftf_topic2_headnod.csv. In the file names, "ftf" is the
 Partner-Avatar-Visible condition (PAV) and "btb" the Partner-Avatar-Not-Visible
-condition (PANV). Required columns:
+condition (PANV). "topic1"/"topic2" mark the dyad's first and second conversation
+(conversation position), not the prompt; the two prompts were counterbalanced. Required columns:
     epoch_ms         headset system time of each sample (ms)
     time_rel_sec     time since the start of the recording (s)
     rot_x_unwrapped  unwrapped head pitch (degrees)
@@ -137,7 +138,7 @@ def movement(x, fs: float = FS) -> dict:
 
 
 def strata(keys):
-    """Group cells by condition, interaction language and topic (nonpartner matching)."""
+    """Group cells by condition, interaction language and conversation position (nonpartner matching)."""
     out = {}
     for k in keys:
         out.setdefault((k[1], k[0][:3], k[2]), []).append(k)

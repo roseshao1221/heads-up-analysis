@@ -6,7 +6,7 @@ Usage:
 Writes to OUT_DIR:
     cells.csv          one row per dyad x condition: real-partner wavelet coherence
                        (broad, focal), Welch coherence, and mean coherence with all
-                       matched nonpartners (same condition, language and topic)
+                       matched nonpartners (same condition, language and conversation position)
     movement.csv       one row per participant x condition: pitch SD, range, band power
     profiles.csv       time-averaged coherence at each frequency (for Fig. 4B; 20 Hz only)
 Run with --fs 10 and --fs 15 for the interpolation-rate check (Sec. 4.1).

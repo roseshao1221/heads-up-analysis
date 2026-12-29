@@ -1,6 +1,6 @@
 """Step 3: real partners versus matched nonpartners, constrained permutation test (Fig. 4C).
 
-Within each stratum (same condition, interaction language and topic), each dyad's
+Within each stratum (same condition, interaction language and conversation position), each dyad's
 participant 1 is re-paired with participant 2 of another dyad, using 10,000 random
 derangements with a fixed seed. Nonpartner coherence is averaged over both directions.
 The one-sided p-value is the share of permutations whose mean coherence is at least
